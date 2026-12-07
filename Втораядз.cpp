@@ -375,4 +375,4 @@ int main()
     cout << "Усиленный урон: " << boostedDamage << endl;
     cout << "Итоговые монеты: " << finalCoins << endl;
 
-}
+}  
